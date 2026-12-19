@@ -1,0 +1,84 @@
+{
+  "longitude": -119.80081919999999,
+  "input_id": "ed4619c2-5acb-475e-90c7-0d144ec99b99",
+  "link": "https://www.google.com/maps/place/US+Coatings/data=!4m7!3m6!1s0x809467a28c8347cd:0x420cf8e6a08a79b6!8m2!3d36.7765877!4d-119.8008192!16s%2Fg%2F11n___cxqr!19sChIJzUeDjKJnlIARtnmKoOb4DEI?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "4759452575643367862",
+  "title": "US Coatings",
+  "categories": [
+    "Flooring contractor"
+  ],
+  "category": "Flooring contractor",
+  "address": "2848 N Wishon Ave, Fresno, CA 93704",
+  "open_hours": {
+    "Friday": [
+      "8 AM–5 PM"
+    ],
+    "Monday": [
+      "8 AM–5 PM"
+    ],
+    "Saturday": [
+      "Closed"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "8 AM–5 PM"
+    ],
+    "Tuesday": [
+      "8 AM–5 PM"
+    ],
+    "Wednesday": [
+      "8 AM–5 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(209) 741-4620",
+  "plus_code": "Q5GX+JM Fresno, California",
+  "review_count": 0,
+  "review_rating": 0,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "latitude": 36.7765877,
+  "longtitude": -119.80081919999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=8dJrJW1tawHRdO4LIPEasQ&cb_client=search.gws-prod.grass&w=408&h=240&yaw=100.625015&pitch=0&thumbfov=100",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x809467a28c8347cd:0x420cf8e6a08a79b6",
+  "street_view_url": "",
+  "place_id": "ChIJzUeDjKJnlIARtnmKoOb4DEI",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "",
+    "name": "US Coatings (Owner)",
+    "link": ""
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "2848 N Wishon Ave",
+    "city": "Fresno",
+    "postal_code": "93704",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [],
+  "user_reviews_extended": null,
+  "emails": null
+}
